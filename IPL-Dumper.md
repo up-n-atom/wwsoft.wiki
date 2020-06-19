@@ -98,8 +98,8 @@ No pin strapping is necessary.
 
 &nbsp; | Value
 -|-
-**Baud Rate:** | 38400
-**Data bits:** | 8
-**Parity:** | None
-**Stop bits:** | 1
-**Flow Control:** | None
+**Baud Rate** | 38400
+**Data bits** | 8
+**Parity** | None
+**Stop bits** | 1
+**Flow Control** | None
