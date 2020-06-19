@@ -11,7 +11,7 @@
 ...
 0024:      B9 00 00                 mov	 cx, 0
                              loc_27:
-0027:      E4 A0                    in	 al, 0xa0           ; MBC check
+0027:      E4 A0                    in	 al, 0xa0           ; Check MBC ready
 0029:      24 80                    and	 al, 0x80
 002b:      75 0C                    jne	 loc_39
 002d:      41                       inc	 cx
@@ -46,7 +46,7 @@
 ...
 002e:      B9 80 00                 mov  cx, 0x80
                              loc_31:
-0031:      E4 A0                    in   al, 0xa0           ; MBC check
+0031:      E4 A0                    in   al, 0xa0           ; Check MBC ready
 0033:      A8 80                    test al, 0x80
 0035:      75 05                    jne	 loc_3c
 0037:      E2 F8                    loop loc_31
