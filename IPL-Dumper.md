@@ -1,5 +1,15 @@
 # IPL Dumper
 
+## Table of Contents
+
+- [Pocket Challenge V2 Bootstrap](#pocket-challenge-v2-bootstrap)
+	- [ASWAN](#aswan)
+	- [SPHINX](#sphinx)
+- [Pocket Challenge V2 Bootstrap Points](##pocket-challenge-v2-bootstrap-points)
+	- [Pocket Challenge V2](#pocket-challenge-v2)
+	- [WonderSwan](#wonderswan)
+	- [WonderSwan Color](#wonderswan-color)
+
 ## Pocket Challenge V2 Bootstrap
 
 ### ASWAN
