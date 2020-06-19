@@ -21,7 +21,7 @@
 0039:      E4 B5                    in	 al, 0xb5           ; Key scan
 003b:      24 02                    and	 al, 2              
 003d:      74 05                    je	 loc_44
-003f:      EA 10 00 00 40           ljmp loc_4_10           ; :) Cartridge ROM
+003f:      EA 10 00 00 40           ljmp loc_4000_10        ; :) Cartridge ROM
                              loc_44:
 0044:      B0 08                    mov  al, 8
 ...
