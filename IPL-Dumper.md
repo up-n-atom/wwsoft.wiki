@@ -78,7 +78,7 @@
 ```
 
 ## Pocket Challenge V2 Bootstrap Points
-> Ground points used in the following images are for demonstration purposes and may not be the most be ideal candidates.
+> Ground points used in the following images are for demonstration purposes and may not be the most practical.
 >
 > No soldering is necessary with the use of 28-30AWG solid-core wire as it can be lodged and held within the vias.
 >
