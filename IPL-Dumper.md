@@ -75,7 +75,7 @@
 
 ### Pocket Challenge V2
 
-No modifications are needed
+No pin strapping is necessary.
 
 ### WonderSwan
 ![WS_PCV2_BS](https://user-images.githubusercontent.com/234549/85171889-e7cde100-b23d-11ea-934b-d22830e5b2ae.jpg)
