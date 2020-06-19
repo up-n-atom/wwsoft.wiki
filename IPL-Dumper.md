@@ -6,17 +6,20 @@
 ```asm
 0000:      FA                       cli
 ...
-0x24:      B9 00 00                 mov	 cx, 0
+0013:      B0 04                    mov  al, 4              ; Init MBC handshake
+0015:      E6 A0                    out  0xa0, al
+...
+0024:      B9 00 00                 mov	 cx, 0
                              loc_27:
-0x27:      E4 A0                    in	 al, 0xa0           ; MBC check
-0x29:      24 80                    and	 al, 0x80
-0x2b:      75 0C                    jne	 loc_39
-0x2d:      41                       inc	 cx
-0x2e:      81 F9 80 00              cmp	 cx, 0x80
-0x32:      75 03                    jne	 loc_37
-0x34:      E9 06 02                 jmp	 loc_23d
+0027:      E4 A0                    in	 al, 0xa0           ; MBC check
+0029:      24 80                    and	 al, 0x80
+002b:      75 0C                    jne	 loc_39
+002d:      41                       inc	 cx
+002e:      81 F9 80 00              cmp	 cx, 0x80
+0032:      75 03                    jne	 loc_37
+0034:      E9 06 02                 jmp	 loc_23d
                              loc_37:
-0x37:      EB EE                    jmp  loc_27
+0037:      EB EE                    jmp  loc_27
                              loc_39:
 0039:      E4 B5                    in	 al, 0xb5           ; Key scan
 003b:      24 02                    and	 al, 2              
@@ -37,6 +40,9 @@
 0000:      FA                       cli
 0001:      FD                       std
 0002:      F8                       clc
+...
+001b:      B0 04                    mov  al, 4              ; Init MBC handshake
+001d:      E6 A0                    out  0xa0, al
 ...
 002e:      B9 80 00                 mov  cx, 0x80
                              loc_31:
