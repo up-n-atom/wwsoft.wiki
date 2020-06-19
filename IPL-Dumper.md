@@ -1,0 +1,71 @@
+# IPL Dumper
+
+## Pocket Challenge V2 Bootstrap
+
+### ASWAN
+```asm
+0000:      FA                       cli
+...
+0x24:      B9 00 00                 mov	 cx, 0
+                             loc_27:
+0x27:      E4 A0                    in	 al, 0xa0           ; MBC check
+0x29:      24 80                    and	 al, 0x80
+0x2b:      75 0C                    jne	 loc_39
+0x2d:      41                       inc	 cx
+0x2e:      81 F9 80 00              cmp	 cx, 0x80
+0x32:      75 03                    jne	 loc_37
+0x34:      E9 06 02                 jmp	 loc_23d
+                             loc_37:
+0x37:      EB EE                    jmp  loc_27
+                             loc_39:
+0039:      E4 B5                    in	 al, 0xb5           ; Key scan
+003b:      24 02                    and	 al, 2              
+003d:      74 05                    je	 loc_44
+003f:      EA 10 00 00 40           ljmp loc_4_10           ; :) Cartridge ROM
+                             loc_44:
+0044:      B0 08                    mov  al, 8
+...
+0230:      E4 A0                    in	 al, 0xa0           ; Lock out
+0232:      24 8C                    and	 al, 0x8c
+0234:      0C 01                    or	 al, 1
+0236:      E6 A0                    out	 0xa0, al
+0238:      EA 00 00 FF FF           ljmp loc_ffff_0         ; :( Cartridge ROM
+...
+```
+### SPHINX
+```asm
+0000:      FA                       cli
+0001:      FD                       std
+0002:      F8                       clc
+...
+002e:      B9 80 00                 mov  cx, 0x80
+                             loc_31:
+0031:      E4 A0                    in   al, 0xa0           ; MBC check
+0033:      A8 80                    test al, 0x80
+0035:      75 05                    jne	 loc_3c
+0037:      E2 F8                    loop loc_31
+0039:      E9 1B 04                 jmp	 loc_457
+                             loc_3c:
+003c:      E4 B5                    in	 al, 0xb5           ; Key scan
+003e:      A8 02                    test al, 2
+0040:      74 05                    je	 loc_47
+0042:      EA 10 00 00 40           ljmp loc_4000_10        ; :) Cartridge ROM
+                             loc_47:
+0047:      B0 08                    mov	 al, 8
+...
+044c:      E4 A0                    in   al, 0xa0           ; Lock out
+044e:      0C 01                    or   al, 1
+0450:      E6 A0                    out  0xa0, al
+0455:      EA 00 00 FF FF           ljmp loc_ffff_0         ; :( Cartridge ROM
+...
+```
+
+## Pocket Challenge V2 Bootstrap Points
+> Ground points used in the following images are for demonstration purposes and may not be the most be ideal candidates.
+
+> Right click on image and choose *Open image in new tab* for full preview.
+
+### WonderSwan
+![WS_PCV2_BS](https://user-images.githubusercontent.com/234549/85171889-e7cde100-b23d-11ea-934b-d22830e5b2ae.jpg)
+### WonderSwan Color
+![WSC_PCV2_BS](https://user-images.githubusercontent.com/234549/85172130-73e00880-b23e-11ea-8986-b836bf8b1451.jpg)
