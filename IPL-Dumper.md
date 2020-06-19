@@ -81,8 +81,6 @@
 > Ground points used in the following images are for demonstration purposes and may not be the most practical.
 >
 > No soldering is necessary with the use of 28-30AWG solid-core wire as it can be lodged and held within the vias.
->
-> Right click on image and choose *Open image in new tab* for full preview.
 
 ### Pocket Challenge V2
 
@@ -90,11 +88,11 @@ No pin strapping is necessary.
 
 ### WonderSwan
 
-![WS_PCV2_BS](https://user-images.githubusercontent.com/234549/85171889-e7cde100-b23d-11ea-934b-d22830e5b2ae.jpg)
+<a href="https://user-images.githubusercontent.com/234549/85171889-e7cde100-b23d-11ea-934b-d22830e5b2ae.jpg" target="_blank">![WS_PCV2_BS](https://user-images.githubusercontent.com/234549/85171889-e7cde100-b23d-11ea-934b-d22830e5b2ae.jpg)</a>
 
 ### WonderSwan Color
 
-![WSC_PCV2_BS](https://user-images.githubusercontent.com/234549/85172130-73e00880-b23e-11ea-8986-b836bf8b1451.jpg)
+<a href="https://user-images.githubusercontent.com/234549/85172130-73e00880-b23e-11ea-8986-b836bf8b1451.jpg" target="_blank">![WSC_PCV2_BS](https://user-images.githubusercontent.com/234549/85172130-73e00880-b23e-11ea-8986-b836bf8b1451.jpg)</a>
 
 ### Serial Parameters
 
