@@ -9,6 +9,7 @@
 	- [Pocket Challenge V2](#pocket-challenge-v2)
 	- [WonderSwan](#wonderswan)
 	- [WonderSwan Color](#wonderswan-color)
+- [Serial Parameters](#serial-parameters)
 
 ## Pocket Challenge V2 Bootstrap
 
@@ -88,6 +89,18 @@
 No pin strapping is necessary.
 
 ### WonderSwan
+
 ![WS_PCV2_BS](https://user-images.githubusercontent.com/234549/85171889-e7cde100-b23d-11ea-934b-d22830e5b2ae.jpg)
+
 ### WonderSwan Color
+
 ![WSC_PCV2_BS](https://user-images.githubusercontent.com/234549/85172130-73e00880-b23e-11ea-8986-b836bf8b1451.jpg)
+
+### Serial Parameters
+
+&nbsp; | Value
+-|-
+**Baud Rate:** | 38400
+**Data bits:** | 8
+**Parity:** | None
+**Stop bits:** | 1
