@@ -68,8 +68,14 @@
 
 ## Pocket Challenge V2 Bootstrap Points
 > Ground points used in the following images are for demonstration purposes and may not be the most be ideal candidates.
-
+>
+> No soldering is necessary with the use of 28-30AWG solid-core wire as it can be lodged and held within the vias.
+>
 > Right click on image and choose *Open image in new tab* for full preview.
+
+### Pocket Challenge V2
+
+No modifications are needed
 
 ### WonderSwan
 ![WS_PCV2_BS](https://user-images.githubusercontent.com/234549/85171889-e7cde100-b23d-11ea-934b-d22830e5b2ae.jpg)
