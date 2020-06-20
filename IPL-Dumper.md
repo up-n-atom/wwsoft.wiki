@@ -5,7 +5,7 @@
 - [Pocket Challenge V2 Bootstrap](#pocket-challenge-v2-bootstrap)
 	- [ASWAN](#aswan)
 	- [SPHINX](#sphinx)
-- [Pocket Challenge V2 Pin Strapping](##pocket-challenge-v2-pin-strapping)
+- [Pocket Challenge V2 Pin Strapping](#pocket-challenge-v2-pin-strapping)
 	- [Pocket Challenge V2](#pocket-challenge-v2)
 	- [WonderSwan](#wonderswan)
 	- [WonderSwan Color](#wonderswan-color)
