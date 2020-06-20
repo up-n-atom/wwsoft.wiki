@@ -80,7 +80,7 @@
 ## Pocket Challenge V2 Bootstrap Points
 > Ground points used in the following images are for demonstration purposes and may not be the most practical.
 >
-> No soldering is necessary with the use of 24-28AWG solid-core wire as it can be lodged and held within the vias; Resistor Leads make for a good fit.
+> No soldering is necessary with the use of 24-28AWG solid-core wire as it can be lodged and held within the vias; Resistor leads make for a good fit.
 
 ### Pocket Challenge V2
 
