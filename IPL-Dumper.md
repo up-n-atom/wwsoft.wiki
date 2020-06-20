@@ -9,6 +9,7 @@
 	- [Pocket Challenge V2](#pocket-challenge-v2)
 	- [WonderSwan](#wonderswan)
 	- [WonderSwan Color](#wonderswan-color)
+	- [SwanCrystal](#swancrystal)
 - [Serial Parameters](#serial-parameters)
 
 ## Pocket Challenge V2 Bootstrap
@@ -93,6 +94,10 @@ No pin strapping is necessary.
 ### WonderSwan Color
 
 <a href="https://user-images.githubusercontent.com/234549/85172130-73e00880-b23e-11ea-8986-b836bf8b1451.jpg" target="_blank">![WSC_PCV2_BS](https://user-images.githubusercontent.com/234549/85172130-73e00880-b23e-11ea-8986-b836bf8b1451.jpg)</a>
+
+### SwanCrystal
+
+<a href="https://user-images.githubusercontent.com/234549/85189162-2a151380-b27a-11ea-8824-17aaebf8db2c.jpg" target="_blank">![SC_PCV2_BS](https://user-images.githubusercontent.com/234549/85189162-2a151380-b27a-11ea-8824-17aaebf8db2c.jpg)</a>
 
 ### Serial Parameters
 
