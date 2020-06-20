@@ -5,6 +5,7 @@
 - [Pocket Challenge V2 Bootstrap](#pocket-challenge-v2-bootstrap)
 	- [ASWAN](#aswan)
 	- [SPHINX](#sphinx)
+	- [SPHINX](#sphinx2)
 - [Pocket Challenge V2 Pin Strapping](#pocket-challenge-v2-pin-strapping)
 	- [Pocket Challenge V2](#pocket-challenge-v2)
 	- [WonderSwan](#wonderswan)
@@ -49,7 +50,7 @@
 ```
 
 ### SPHINX
-```
+```asm
 0000:      FA                       cli
 0001:      FD                       std
 0002:      F8                       clc
