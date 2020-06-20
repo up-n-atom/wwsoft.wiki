@@ -5,7 +5,7 @@
 - [Pocket Challenge V2 Bootstrap](#pocket-challenge-v2-bootstrap)
 	- [ASWAN](#aswan)
 	- [SPHINX](#sphinx)
-- [Pocket Challenge V2 Bootstrap Points](##pocket-challenge-v2-bootstrap-points)
+- [Pocket Challenge V2 Pin Strapping](##pocket-challenge-v2-pin-strapping)
 	- [Pocket Challenge V2](#pocket-challenge-v2)
 	- [WonderSwan](#wonderswan)
 	- [WonderSwan Color](#wonderswan-color)
@@ -78,7 +78,7 @@
 ...
 ```
 
-## Pocket Challenge V2 Bootstrap Points
+## Pocket Challenge V2 Pin Strapping
 > Ground points used in the following images are for demonstration purposes and may not be the most practical.
 >
 > No soldering is necessary with the use of 24-28AWG solid-core wire as it can be lodged and held within the vias; Resistor leads make for a good fit.
