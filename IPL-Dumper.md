@@ -132,7 +132,7 @@ SHA-256 82E96ADDF5AB1CE09A84B6EEDAA904E4CA432756851F7E0CC0649006C183834D
 ## Pocket Challenge V2 Pin Strapping
 > Ground points used in the following images are for demonstration purposes and may not be the most practical.
 >
-> No soldering is necessary with the use of 24-28AWG solid-core wire as it can be lodged and held within the vias; Resistor leads make for a good fit.
+> No soldering is necessary with the use of 24-28AWG solid-core wire as it can be lodged and held within the vias; Resistor leads make for a snug fit.
 
 ### Pocket Challenge V2
 
