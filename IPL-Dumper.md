@@ -5,7 +5,7 @@
 - [Pocket Challenge V2 Bootstrap](#pocket-challenge-v2-bootstrap)
 	- [ASWAN](#aswan)
 	- [SPHINX](#sphinx)
-	- [SPHINX](#sphinx2)
+	- [SPHINX2](#sphinx2)
 - [Pocket Challenge V2 Pin Strapping](#pocket-challenge-v2-pin-strapping)
 	- [Pocket Challenge V2](#pocket-challenge-v2)
 	- [WonderSwan](#wonderswan)
@@ -16,6 +16,12 @@
 ## Pocket Challenge V2 Bootstrap
 
 ### ASWAN
+
+```
+MD5     54B915694731CC22E07D3FB8A00EE2DB
+SHA-256 BF4480DBEA1C47C8B54CE7BE9382BC1006148F431FBE4277E136351FA74F635E
+```
+
 ```asm
 0000:      FA                       cli
 ...
@@ -50,6 +56,12 @@
 ```
 
 ### SPHINX
+
+```
+MD5     880893BD5A7D53FFF826BD76A83D566E
+SHA-256 F5A5C044D84CE1681F94E9EF74287CB989784497BE5BD5108DF17908DFA55DB2
+```
+
 ```asm
 0000:      FA                       cli
 0001:      FD                       std
@@ -81,6 +93,12 @@
 ```
 
 ### SPHINX2
+
+```
+MD5     D3EFF34719A363E586E12B700501ED91
+SHA-256 82E96ADDF5AB1CE09A84B6EEDAA904E4CA432756851F7E0CC0649006C183834D
+```
+
 ```asm
 0000:      FA                       cli
 0001:      FD                       std
