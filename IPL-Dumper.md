@@ -47,7 +47,39 @@
 0238:      EA 00 00 FF FF           ljmp loc_ffff_0         ; :( Cartridge ROM
 ...
 ```
+
 ### SPHINX
+```
+0000:      FA                       cli
+0001:      FD                       std
+0002:      F8                       clc
+...
+001b:      B0 04                    mov  al, 4              ; Init MBC handshake
+001d:      E6 A0                    out  0xa0, al
+...
+002e:      B9 80 00                 mov  cx, 0x80
+                             loc_31:
+0031:      E4 A0                    in   al, 0xa0           ; Check MBC ready
+0033:      A8 80                    test al, 0x80
+0035:      75 05                    jne	 loc_3c
+0037:      E2 F8                    loop loc_31
+0039:      E9 F9 03                 jmp	 loc_435
+                             loc_3c:
+003c:      E4 B5                    in	 al, 0xb5           ; Key scan
+003e:      A8 02                    test al, 2
+0040:      74 05                    je	 loc_47
+0042:      EA 10 00 00 40           ljmp loc_4000_10        ; :) Cartridge ROM
+                             loc_47:
+0047:      B8 AA 55                 mov  ax, 0x55aa
+...
+044c:      E4 A0                    in   al, 0xa0           ; Lock out
+044e:      FE C0                    inc  al
+0450:      E6 A0                    out  0xa0, al
+0455:      EA 00 00 FF FF           ljmp loc_ffff_0         ; :( Cartridge ROM
+...
+```
+
+### SPHINX2
 ```asm
 0000:      FA                       cli
 0001:      FD                       std
