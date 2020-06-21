@@ -169,8 +169,8 @@ No pin strapping is necessary.
 - On the console, enter *Fraya Monitor* by holding ``B`` during bootup
 - Within *Freya Monitor*, enter ``Setup``, set *Baudrate* to ``38400`` and select ``OK``
 - __Perform *Soft* backup__
+	- Within *Freya Monitor*, select ``Send Soft``
 	- On the receiving PC, initiate an *XMODEM* transfer to receive a file
-	- Within *Freya Monitor*, select ``Send Soft`` and wait for competition
 - Install *IPL Dumper* ``wwsoft``
-	- Within *Freya Monitor*, select ``Recv Soft``
 	- On the sending PC, initiate an *XMODEM* transfer to send the ``wwsoft`` file
+	- Within *Freya Monitor*, select ``Recv Soft``
