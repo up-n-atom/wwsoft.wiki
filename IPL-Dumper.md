@@ -26,12 +26,12 @@ SHA-256 BF4480DBEA1C47C8B54CE7BE9382BC1006148F431FBE4277E136351FA74F635E
 ```asm
 0000:      FA                       cli
 ...
-0013:      B0 04                    mov  al, 4              ; Init MBC handshake
+0013:      B0 04                    mov  al, 4              ; Init bus
 0015:      E6 A0                    out  0xa0, al
 ...
 0024:      B9 00 00                 mov	 cx, 0
                              loc_27:
-0027:      E4 A0                    in	 al, 0xa0           ; Check MBC ready
+0027:      E4 A0                    in	 al, 0xa0           ; Wait for MBC
 0029:      24 80                    and	 al, 0x80
 002b:      75 0C                    jne	 loc_39
 002d:      41                       inc	 cx
@@ -68,12 +68,12 @@ SHA-256 F5A5C044D84CE1681F94E9EF74287CB989784497BE5BD5108DF17908DFA55DB2
 0001:      FD                       std
 0002:      F8                       clc
 ...
-001b:      B0 04                    mov  al, 4              ; Init MBC handshake
+001b:      B0 04                    mov  al, 4              ; Init bus
 001d:      E6 A0                    out  0xa0, al
 ...
 002e:      B9 80 00                 mov  cx, 0x80
                              loc_31:
-0031:      E4 A0                    in   al, 0xa0           ; Check MBC ready
+0031:      E4 A0                    in   al, 0xa0           ; Wait for MBC
 0033:      A8 80                    test al, 0x80
 0035:      75 05                    jne	 loc_3c
 0037:      E2 F8                    loop loc_31
@@ -105,12 +105,12 @@ SHA-256 82E96ADDF5AB1CE09A84B6EEDAA904E4CA432756851F7E0CC0649006C183834D
 0001:      FD                       std
 0002:      F8                       clc
 ...
-001b:      B0 04                    mov  al, 4              ; Init MBC handshake
+001b:      B0 04                    mov  al, 4              ; Init bus
 001d:      E6 A0                    out  0xa0, al
 ...
 002e:      B9 80 00                 mov  cx, 0x80
                              loc_31:
-0031:      E4 A0                    in   al, 0xa0           ; Check MBC ready
+0031:      E4 A0                    in   al, 0xa0           ; Wait for MBC
 0033:      A8 80                    test al, 0x80
 0035:      75 05                    jne	 loc_3c
 0037:      E2 F8                    loop loc_31
