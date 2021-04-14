@@ -161,16 +161,24 @@ No pin strapping is necessary.
 **Stop bits** | 1
 **Flow Control** | None
 
+![tera term port setup](https://user-images.githubusercontent.com/234549/114757448-e1a77480-9d29-11eb-9249-fe89f5f5a2f2.JPG)
+
 ### WonderWitch Setup
 
 > :warning: Perform the following setup on a non-strapped system
 
 - Connect the serial cable to both the PC and console
 - On the console, enter *Fraya Monitor* by holding ``B`` during bootup
-- Within *Freya Monitor*, enter ``Setup``, set *Baudrate* to ``38400`` and select ``OK``
+- Within *Freya Monitor*, enter ``Setup``, set *Baudrate* to ``38400`` and select ``OK``<br/>
+  ![SWJ-7AC003_FREYA120-0000](https://user-images.githubusercontent.com/234549/114760004-ddc92180-9d2c-11eb-86e3-4a5fff52864b.png)
+  ![SWJ-7AC003_FREYA120-0001](https://user-images.githubusercontent.com/234549/114760161-08b37580-9d2d-11eb-93bb-906fe16525dc.png)
 - __Perform *Soft* backup__
-	- Within *Freya Monitor*, select ``Send Soft``
-	- On the receiving PC, initiate an *XMODEM* transfer to receive a file
+	- Within *Freya Monitor*, select ``Send Soft``<br/>
+	  ![SWJ-7AC003_FREYA120-0006](https://user-images.githubusercontent.com/234549/114760290-27197100-9d2d-11eb-8e3d-95bf41ad8036.png)
+	- On the receiving PC, initiate an *XMODEM* transfer to receive a file<br/>
+	  ![tera term xmodem receive](https://user-images.githubusercontent.com/234549/114758080-92ae0f00-9d2a-11eb-82e4-1f4f1b49f662.JPG)
 - Install *IPL Dumper* ``wwsoft``
-	- On the sending PC, initiate an *XMODEM* transfer to send the ``wwsoft`` file
-	- Within *Freya Monitor*, select ``Recv Soft``
+	- On the sending PC, initiate an *XMODEM* transfer to send the ``wwsoft`` file<br/>
+	  ![teratermxmodemsend](https://user-images.githubusercontent.com/234549/114759413-1e746b00-9d2c-11eb-86fc-f3fe0c10b8d3.JPG)
+	- Within *Freya Monitor*, select ``Recv Soft``<br/>
+	![SWJ-7AC003_FREYA120-0005](https://user-images.githubusercontent.com/234549/114760421-49ab8a00-9d2d-11eb-93dc-36c7556198d0.png)
